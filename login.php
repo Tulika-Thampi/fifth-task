@@ -109,11 +109,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             
             <button type="submit" class="btn btn-primary">Login</button>
         </form>
-        
-        <div class="demo-info">
-            <h3>Demo Credentials</h3>
-            <p><strong>Admin:</strong> admin@bookstore.com / Admin123</p>
-        </div>
+
     </div>
 </body>
 </html>
